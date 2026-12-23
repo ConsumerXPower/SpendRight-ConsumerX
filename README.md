@@ -80,3 +80,19 @@ Intelligent agents provide expanded capability.
 Power already belongs to you.
 
 Exercise it.
+
+
+## Full-Text Papers (PDF)
+
+1. [Redesigning Economic Participation](01-Redesigning%20Economic%20Participation%20The%20SpendRight%20Philosophy%20and%20the%20CXP%20Model%20of%20Value%20Return.pdf)
+
+2. [Consumption as the Foundation of the Economic System](02-Consumption%20as%20the%20Foundation%20of%20the%20Economic%20System.pdf)
+
+3. [Success, Social Power, and the Forgotten Vote of Consumers](03-Success%20Social%20Power%20and%20the%20Forgotten%20Vote%20of%20Consumers.pdf)
+
+4. [Consumption as Civic Power](04-Consumption%20as%20Civic%20Power%20How%20Distributed%20Choice%20Shapes%20Markets%20and%20Reclaims%20Economic%20Agency%281%29.pdf)
+
+5. [From Political and Economic Autocracy to Political and Economic Democracy](05-From%20Political%20and%20Economic%20Autocracy%20to%20Political%20and%20Economic%20Democracy%282%29.pdf)
+
+6. [The Road to Economic Democracy](06-The%20Road%20to%20Economic%20Democracy%287%29.pdf)
+
