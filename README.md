@@ -96,3 +96,17 @@ Exercise it.
 
 6. [The Road to Economic Democracy](06-The%20Road%20to%20Economic%20Democracy%287%29.pdf)
 
+
+## Full-Text Papers
+
+1. [Redesigning Economic Participation](01-Redesigning-Economic-Participation.md)
+
+2. [Consumption as the Foundation of the Economic System](02-Consumption-as-the-Foundation.md)
+
+3. [Success, Social Power, and the Forgotten Vote of Consumers](03-Success-and-Social-Power.md)
+
+4. [Consumption as Civic Power](04-Consumption-as-Civic-Power.md)
+
+5. [From Political and Economic Autocracy to Political and Economic Democracy](05-Political-and-Economic-Democracy.md)
+
+6. [The Road to Economic Democracy](06-The-Road-to-Economic-Democracy.md)
